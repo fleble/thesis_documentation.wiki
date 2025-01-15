@@ -1,5 +1,1 @@
-PhD thesis documentation
-
-### Statistical inference
-* [Environment](stat-inference-env)
-* [Configs](stat-inference-configs)
+PhD thesis documentation: browse the different pages in the sidebar.
