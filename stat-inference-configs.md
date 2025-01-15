@@ -10,7 +10,7 @@ Example config for combination:
 * without systematics: `mDarkScan_mMed-2000_rInv-0p3_yukawa-1_noSyst_data_run2_combination0_10PctUnc`
 
 Some settings (what to run), are defined globally in `/t3home/fleble/SVJ/StatInferenceFramework/central_settings.py`:
-```
+```python
 #actions              
 generate_pseudo_data = False
 do_fits = False
