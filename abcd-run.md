@@ -1,5 +1,14 @@
 As instructed in https://github.com/cesarecazzaniga/ABCD_Disco_framework
 
+Need to run each step one-by-one, sometimes changing the config in between:
+* `--make_input_datasets`
+* `--prepare_files`
+* `--train_model --mdmm`
+* `--evaluate_model`
+* `--analyse_ABCD_Disco`
+* `--apply_ABCD_Disco`
+
+
 Some "hacks":
 * To prepare the input files (`--make_input_datasets`), I run locally. If doing bkg + signal, some counter in uproot overflows. Need to do all bkgs, then all signals separately by commenting out the corresponding config. It is important to uncomment everything for the next steps!
 * For the training (`--train_model --mdmm`), I hacked the code to have 32 batches per epoch. Can increase to 64 or 128. Too many batches per epoch otherwise!
