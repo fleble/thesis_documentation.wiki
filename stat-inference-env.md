@@ -1,6 +1,6 @@
 # Setup environment for the stat inference framework
 
-Source the following file
+Source the following file:
 ```bash
 #!/bin/bash
 
