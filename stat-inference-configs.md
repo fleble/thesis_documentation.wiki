@@ -12,8 +12,8 @@ Example config for combination:
 List of configs ran for the thesis:
 `/t3home/fleble/SVJ/StatInferenceFramework/run_makeStatInference.sh`    
 Names should be self explanatory, apart from:
-* `combination` -> 1SVJ + 2SVJ + 3+SVJ
-* `combination0` -> 0SVJ + 1SVJ + 2SVJ + 3+SVJ
+* `combination` -> 1SVJ + 2SVJ + 3PSVJ
+* `combination0` -> 0SVJ + 1SVJ + 2SVJ + 3PSVJ
 
 Some settings (what to run), are defined globally in `/t3home/fleble/SVJ/StatInferenceFramework/central_settings.py`:
 ```python
