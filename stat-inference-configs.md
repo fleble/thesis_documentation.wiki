@@ -9,6 +9,12 @@ Example config for 1 category:
 Example config for combination:
 * without systematics: `mDarkScan_mMed-2000_rInv-0p3_yukawa-1_noSyst_data_run2_combination0_10PctUnc`
 
+List of configs ran for the thesis:
+`/t3home/fleble/SVJ/StatInferenceFramework/run_makeStatInference.sh`    
+Names should be self explanatory, apart from:
+* `combination` -> 1SVJ + 2SVJ + 3+SVJ
+* `combination0` -> 0SVJ + 1SVJ + 2SVJ + 3+SVJ
+
 Some settings (what to run), are defined globally in `/t3home/fleble/SVJ/StatInferenceFramework/central_settings.py`:
 ```python
 #actions              
