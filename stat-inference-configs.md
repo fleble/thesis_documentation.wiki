@@ -54,3 +54,5 @@ run_postfit_results = 0
 run_impacts = 1
 method = "AsymptoticLimits"  # does not matter
 ```
+
+To run impacts for Asimov data, need to set `run_blind = True` in the respective `statInference_processing.py` config file (with the latest version of the code from the repo).
