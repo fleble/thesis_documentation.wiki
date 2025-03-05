@@ -1,6 +1,7 @@
 ### Samples
 * [Samples location](samples-location)
 * [Skims production](Skims-production)
+* [Adding WNAE score to skims](Adding-WNAE-score)
 
 ### ABCDisCoTEC
 * [Environment](abcd-env)
