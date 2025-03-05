@@ -1,5 +1,6 @@
 ### Samples
 * [Samples location](samples-location)
+* [Skims production](Skims-production)
 
 ### ABCDisCoTEC
 * [Environment](abcd-env)
